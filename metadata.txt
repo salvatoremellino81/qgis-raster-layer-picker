@@ -1,0 +1,18 @@
+[general]
+name=Raster Layer Picker
+qgisMinimumVersion=3.28
+description=Click on the map to identify and select among overlapping raster layers with valid data at that point.
+version=1.0.0
+author=Salvatore Mellino
+email=salvatore.mellino@gmail.com
+about=When working with stacked rasters (bathymetry grids, DEMs, satellite tiles, geophysical surfaces), clicking on the map gives you information only about the active layer. Raster Layer Picker samples every visible raster at the clicked point, filters out NoData and NaN values, and lets you pick the layer you need from a sorted dialog. Handles CRS transforms automatically.
+tracker=https://github.com/salvatoremellino81/qgis-raster-layer-picker/issues
+repository=https://github.com/salvatoremellino81/qgis-raster-layer-picker
+tags=raster, pick, identify, stack, layers, bathymetry, DEM, geophysics
+homepage=https://github.com/salvatoremellino81/qgis-raster-layer-picker
+category=Raster
+icon=icon.svg
+experimental=False
+deprecated=False
+changelog=
+    1.0.0 - Initial release
